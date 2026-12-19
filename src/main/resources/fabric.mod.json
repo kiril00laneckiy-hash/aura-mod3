@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "auramod",
+  "version": "${version}",
+  "name": "Aura Mod 2",
+  "description": "KillAura + TargetStrafe with a menu (Right Shift).",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.aura.AuraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
